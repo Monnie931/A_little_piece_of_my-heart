@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#210b16">
+  <title>A Little Piece of My Heart ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="petals" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">♡ <span>just for you</span></a>
+    <button class="music-toggle" id="musicToggle" aria-label="Play background music">♫ <span id="musicLabel">Play our song</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <p class="eyebrow reveal">A LITTLE PIECE OF MY HEART</p>
+      <div class="hero-heart reveal">♥</div>
+      <h1 class="reveal">To my <em id="herName">beautiful girl</em></h1>
+      <p class="hero-copy reveal">I made a little corner of the world just for you.<br>Take your time. Every word comes from my heart.</p>
+      <button class="primary-btn reveal" id="beginBtn">Open my heart <span>♡</span></button>
+      <div class="scroll-note">SCROLL TO FEEL THE LOVE <span>↓</span></div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="section-kicker reveal">01 — A NOTE FOR YOU</div>
+      <h2 class="reveal">A letter from<br><em>my heart</em></h2>
+      <div class="letter-card reveal">
+        <div class="letter-flower">✿</div>
+        <p class="letter-greeting">My love,</p>
+        <p id="letterText">If I could give you one thing in this world, it would be the ability to see yourself through my eyes. Then you would understand how special you are to me, how your smile can soften the hardest day, and how grateful I am that our paths crossed.</p>
+        <p class="letter-sign">Always yours, <span>♡</span></p>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="memories">
+      <div class="section-kicker reveal">02 — LITTLE MOMENTS</div>
+      <h2 class="reveal">A beautiful soul,<br><em>in every frame</em></h2>
+      <p class="section-copy reveal">A few moments to remind you how lovely you are.</p>
+      <div class="gallery">
+        <figure class="photo-card photo-tall reveal"><img src="assets/photos/photo1.jpg" alt="A favourite photo of you"><figcaption>Simply beautiful <span>♡</span></figcaption></figure>
+        <figure class="photo-card photo-wide reveal"><img src="assets/photos/photo2.jpg" alt="A lovely memory"><figcaption>Your smile, my favourite view <span>♡</span></figcaption></figure>
+        <figure class="photo-card reveal"><img src="assets/photos/photo3.jpg" alt="A special moment"><figcaption>One of a kind <span>♡</span></figcaption></figure>
+        <figure class="photo-card reveal"><img src="assets/photos/photo4.jpg" alt="A treasured photo"><figcaption>My favourite person <span>♡</span></figcaption></figure>
+        <figure class="photo-card photo-wide reveal"><img src="assets/photos/photo5.jpg" alt="Another beautiful memory"><figcaption>And still, you take my breath away <span>♡</span></figcaption></figure>
+      </div>
+      <p class="photo-tip">Replace the sample photos in <code>assets/photos</code> with her pictures, keeping the same filenames.</p>
+    </section>
+
+    <section class="reasons-section section">
+      <div class="section-kicker reveal">03 — THE LITTLE THINGS</div>
+      <h2 class="reveal">Reasons I love <em>you</em></h2>
+      <div class="reason-grid">
+        <article class="reason reveal"><span>01</span><h3>Your smile</h3><p>It makes ordinary moments feel like something magical.</p></article>
+        <article class="reason reveal"><span>02</span><h3>Your heart</h3><p>The warmth and kindness you bring into the world.</p></article>
+        <article class="reason reveal"><span>03</span><h3>Simply you</h3><p>There is no one else I would rather discover life with.</p></article>
+      </div>
+    </section>
+
+    <section class="final-section section">
+      <div class="final-glow"></div>
+      <div class="section-kicker reveal">04 — ONE LAST THING</div>
+      <div class="big-heart reveal">♥</div>
+      <h2 class="reveal">When you know,<br><em>you know.</em></h2>
+      <p class="final-copy reveal">And somehow, my heart keeps finding its way to you.<br>Thank you for being you.</p>
+      <p class="forever reveal">With all my love <span>♡</span></p>
+      <button class="replay-btn reveal" id="surpriseBtn">A little more love ✨</button>
+      <p class="surprise-message" id="surpriseMessage" aria-live="polite">If I had to choose again, I would still choose you. ❤️</p>
+    </section>
+  </main>
+
+  <footer>MADE WITH LOVE, JUST FOR YOU <span>♡</span></footer>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="assets/music/love-song.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
